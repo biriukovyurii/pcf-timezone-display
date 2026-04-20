@@ -24,7 +24,7 @@ Admins pick up to three default timezones and set an optional label for each (e.
 
 ## Installation
 
-1. Download the latest managed solution zip from the [Releases page](https://github.com/biriukovyurii/pcf-factory/releases).
+1. Download the latest managed solution zip from the [Releases page](https://github.com/biriukovyurii/pcf-timezone-display/releases).
 2. Open [make.powerapps.com](https://make.powerapps.com) → **Solutions** → **Import solution**.
 3. Upload the zip and follow the import wizard.
 4. Open your form in the form designer, select a DateTime field, and under **Components** pick **Timezone Display**.
