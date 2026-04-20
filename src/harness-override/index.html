@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PCF Control Sandbox</title>
+    <!-- React 18 platform library: sets window.Reactv18 and window.ReactDOMv18 -->
+    <script src="lib/react_18_3_1.js"></script>
+    <script>
+        // Alias for Fluent UI which expects window.React and window.ReactDOM
+        window.React = window.Reactv18;
+        window.ReactDOM = window.ReactDOMv18;
+    </script>
+    <!-- Fluent UI v9 platform library: sets window.FluentUIReactv940 -->
+    <script src="lib/fluent_9_4_0.js"></script>
+    <script defer="defer" src="harness.js"></script>
+</head>
+<body>
+    <div id="app-root"></div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+# Dependencies
+src/node_modules/
+
+# Build outputs
+src/out/
+src/generated/
+Solution/bin/
+Solution/obj/
+
+# NuGet packages
+Solution/packages/
+
+# IDE and editor files
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Test coverage
+src/coverage/
+
+# Debug logs
+npm-debug.log*
+
+# PCF test harness
+src/.pcfconfig

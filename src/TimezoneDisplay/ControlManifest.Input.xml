@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="YBLabs" constructor="TimezoneDisplay" version="1.1.2"
+    display-name-key="TimezoneDisplay_DisplayName"
+    description-key="TimezoneDisplay_Desc"
+    control-type="virtual">
+
+    <property name="dateTimeField"
+      display-name-key="dateTimeField_DisplayName"
+      description-key="dateTimeField_Desc"
+      of-type="DateAndTime.DateAndTime"
+      usage="bound"
+      required="true" />
+
+    <property name="Timezone1"
+      display-name-key="Timezone 1"
+      description-key="First additional timezone to display alongside the user auto-detected timezone"
+      of-type="Enum"
+      usage="input"
+      required="false"
+      default-value="none">
+      <value name="None" display-name-key="None">none</value>
+      <value name="(UTC-12:00) International Date Line West" display-name-key="(UTC-12:00) International Date Line West">Etc/GMT+12</value>
+      <value name="(UTC-11:00) Coordinated Universal Time-11" display-name-key="(UTC-11:00) Coordinated Universal Time-11">Pacific/Midway</value>
+      <value name="(UTC-10:00) Hawaii" display-name-key="(UTC-10:00) Hawaii">Pacific/Honolulu</value>
+      <value name="(UTC-09:00) Alaska" display-name-key="(UTC-09:00) Alaska">America/Anchorage</value>
+      <value name="(UTC-08:00) Pacific Time (US &amp; Canada)" display-name-key="(UTC-08:00) Pacific Time (US &amp; Canada)">America/Los_Angeles</value>
+      <value name="(UTC-07:00) Mountain Time (US &amp; Canada)" display-name-key="(UTC-07:00) Mountain Time (US &amp; Canada)">America/Denver</value>
+      <value name="(UTC-07:00) Arizona" display-name-key="(UTC-07:00) Arizona">America/Phoenix</value>
+      <value name="(UTC-06:00) Central Time (US &amp; Canada)" display-name-key="(UTC-06:00) Central Time (US &amp; Canada)">America/Chicago</value>
+      <value name="(UTC-06:00) Guadalajara, Mexico City, Monterrey" display-name-key="(UTC-06:00) Guadalajara, Mexico City, Monterrey">America/Mexico_City</value>
+      <value name="(UTC-05:00) Eastern Time (US &amp; Canada)" display-name-key="(UTC-05:00) Eastern Time (US &amp; Canada)">America/New_York</value>
+      <value name="(UTC-05:00) Bogota, Lima, Quito, Rio Branco" display-name-key="(UTC-05:00) Bogota, Lima, Quito, Rio Branco">America/Bogota</value>
+      <value name="(UTC-04:00) Atlantic Time (Canada)" display-name-key="(UTC-04:00) Atlantic Time (Canada)">America/Halifax</value>
+      <value name="(UTC-04:00) Santiago" display-name-key="(UTC-04:00) Santiago">America/Santiago</value>
+      <value name="(UTC-03:30) Newfoundland" display-name-key="(UTC-03:30) Newfoundland">America/St_Johns</value>
+      <value name="(UTC-03:00) Brasilia" display-name-key="(UTC-03:00) Brasilia">America/Sao_Paulo</value>
+      <value name="(UTC-03:00) City of Buenos Aires" display-name-key="(UTC-03:00) City of Buenos Aires">America/Argentina/Buenos_Aires</value>
+      <value name="(UTC-02:00) Greenland" display-name-key="(UTC-02:00) Greenland">America/Godthab</value>
+      <value name="(UTC-01:00) Azores" display-name-key="(UTC-01:00) Azores">Atlantic/Azores</value>
+      <value name="(UTC) Coordinated Universal Time" display-name-key="(UTC) Coordinated Universal Time">UTC</value>
+      <value name="(UTC+00:00) Dublin, Edinburgh, Lisbon, London" display-name-key="(UTC+00:00) Dublin, Edinburgh, Lisbon, London">Europe/London</value>
+      <value name="(UTC+01:00) West Central Africa" display-name-key="(UTC+01:00) West Central Africa">Africa/Lagos</value>
+      <value name="(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna" display-name-key="(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna">Europe/Berlin</value>
+      <value name="(UTC+01:00) Brussels, Copenhagen, Madrid, Paris" display-name-key="(UTC+01:00) Brussels, Copenhagen, Madrid, Paris">Europe/Brussels</value>
+      <value name="(UTC+01:00) Sarajevo, Skopje, Warsaw, Zagreb" display-name-key="(UTC+01:00) Sarajevo, Skopje, Warsaw, Zagreb">Europe/Warsaw</value>
+      <value name="(UTC+02:00) Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius" display-name-key="(UTC+02:00) Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius">Europe/Helsinki</value>
+      <value name="(UTC+02:00) Athens, Bucharest" display-name-key="(UTC+02:00) Athens, Bucharest">Europe/Bucharest</value>
+      <value name="(UTC+02:00) Jerusalem" display-name-key="(UTC+02:00) Jerusalem">Asia/Jerusalem</value>
+      <value name="(UTC+02:00) Cairo" display-name-key="(UTC+02:00) Cairo">Africa/Cairo</value>
+      <value name="(UTC+02:00) Harare, Pretoria" display-name-key="(UTC+02:00) Harare, Pretoria">Africa/Johannesburg</value>
+      <value name="(UTC+03:00) Istanbul" display-name-key="(UTC+03:00) Istanbul">Europe/Istanbul</value>
+      <value name="(UTC+03:00) Moscow, St. Petersburg" display-name-key="(UTC+03:00) Moscow, St. Petersburg">Europe/Moscow</value>
+      <value name="(UTC+03:00) Kuwait, Riyadh" display-name-key="(UTC+03:00) Kuwait, Riyadh">Asia/Riyadh</value>
+      <value name="(UTC+03:00) Nairobi" display-name-key="(UTC+03:00) Nairobi">Africa/Nairobi</value>
+      <value name="(UTC+03:30) Tehran" display-name-key="(UTC+03:30) Tehran">Asia/Tehran</value>
+      <value name="(UTC+04:00) Abu Dhabi, Muscat" display-name-key="(UTC+04:00) Abu Dhabi, Muscat">Asia/Dubai</value>
+      <value name="(UTC+05:00) Islamabad, Karachi" display-name-key="(UTC+05:00) Islamabad, Karachi">Asia/Karachi</value>
+      <value name="(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi" display-name-key="(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi">Asia/Kolkata</value>
+      <value name="(UTC+06:00) Dhaka" display-name-key="(UTC+06:00) Dhaka">Asia/Dhaka</value>
+      <value name="(UTC+07:00) Bangkok, Hanoi, Jakarta" display-name-key="(UTC+07:00) Bangkok, Hanoi, Jakarta">Asia/Bangkok</value>
+      <value name="(UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi" display-name-key="(UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi">Asia/Shanghai</value>
+      <value name="(UTC+08:00) Kuala Lumpur, Singapore" display-name-key="(UTC+08:00) Kuala Lumpur, Singapore">Asia/Singapore</value>
+      <value name="(UTC+08:00) Perth" display-name-key="(UTC+08:00) Perth">Australia/Perth</value>
+      <value name="(UTC+09:00) Osaka, Sapporo, Tokyo" display-name-key="(UTC+09:00) Osaka, Sapporo, Tokyo">Asia/Tokyo</value>
+      <value name="(UTC+09:00) Seoul" display-name-key="(UTC+09:00) Seoul">Asia/Seoul</value>
+      <value name="(UTC+09:30) Adelaide" display-name-key="(UTC+09:30) Adelaide">Australia/Adelaide</value>
+      <value name="(UTC+10:00) Canberra, Melbourne, Sydney" display-name-key="(UTC+10:00) Canberra, Melbourne, Sydney">Australia/Sydney</value>
+      <value name="(UTC+11:00) Solomon Is., New Caledonia" display-name-key="(UTC+11:00) Solomon Is., New Caledonia">Pacific/Guadalcanal</value>
+      <value name="(UTC+12:00) Auckland, Wellington" display-name-key="(UTC+12:00) Auckland, Wellington">Pacific/Auckland</value>
+      <value name="(UTC+13:00) Samoa" display-name-key="(UTC+13:00) Samoa">Pacific/Apia</value>
+      <value name="(UTC+14:00) Kiritimati Island" display-name-key="(UTC+14:00) Kiritimati Island">Pacific/Kiritimati</value>
+    </property>
+
+    <property name="TimezoneLabel1"
+      display-name-key="Timezone 1 Label"
+      description-key="Custom label for Timezone 1, e.g. HQ, Client. Leave empty to use the timezone name."
+      of-type="SingleLine.Text"
+      usage="input"
+      required="false"
+      default-value="" />
+
+    <property name="Timezone2"
+      display-name-key="Timezone 2"
+      description-key="Second additional timezone"
+      of-type="Enum"
+      usage="input"
+      required="false"
+      default-value="none">
+      <value name="None" display-name-key="None">none</value>
+      <value name="(UTC-12:00) International Date Line West" display-name-key="(UTC-12:00) International Date Line West">Etc/GMT+12</value>
+      <value name="(UTC-11:00) Coordinated Universal Time-11" display-name-key="(UTC-11:00) Coordinated Universal Time-11">Pacific/Midway</value>
+      <value name="(UTC-10:00) Hawaii" display-name-key="(UTC-10:00) Hawaii">Pacific/Honolulu</value>
+      <value name="(UTC-09:00) Alaska" display-name-key="(UTC-09:00) Alaska">America/Anchorage</value>
+      <value name="(UTC-08:00) Pacific Time (US &amp; Canada)" display-name-key="(UTC-08:00) Pacific Time (US &amp; Canada)">America/Los_Angeles</value>
+      <value name="(UTC-07:00) Mountain Time (US &amp; Canada)" display-name-key="(UTC-07:00) Mountain Time (US &amp; Canada)">America/Denver</value>
+      <value name="(UTC-07:00) Arizona" display-name-key="(UTC-07:00) Arizona">America/Phoenix</value>
+      <value name="(UTC-06:00) Central Time (US &amp; Canada)" display-name-key="(UTC-06:00) Central Time (US &amp; Canada)">America/Chicago</value>
+      <value name="(UTC-06:00) Guadalajara, Mexico City, Monterrey" display-name-key="(UTC-06:00) Guadalajara, Mexico City, Monterrey">America/Mexico_City</value>
+      <value name="(UTC-05:00) Eastern Time (US &amp; Canada)" display-name-key="(UTC-05:00) Eastern Time (US &amp; Canada)">America/New_York</value>
+      <value name="(UTC-05:00) Bogota, Lima, Quito, Rio Branco" display-name-key="(UTC-05:00) Bogota, Lima, Quito, Rio Branco">America/Bogota</value>
+      <value name="(UTC-04:00) Atlantic Time (Canada)" display-name-key="(UTC-04:00) Atlantic Time (Canada)">America/Halifax</value>
+      <value name="(UTC-04:00) Santiago" display-name-key="(UTC-04:00) Santiago">America/Santiago</value>
+      <value name="(UTC-03:30) Newfoundland" display-name-key="(UTC-03:30) Newfoundland">America/St_Johns</value>
+      <value name="(UTC-03:00) Brasilia" display-name-key="(UTC-03:00) Brasilia">America/Sao_Paulo</value>
+      <value name="(UTC-03:00) City of Buenos Aires" display-name-key="(UTC-03:00) City of Buenos Aires">America/Argentina/Buenos_Aires</value>
+      <value name="(UTC-02:00) Greenland" display-name-key="(UTC-02:00) Greenland">America/Godthab</value>
+      <value name="(UTC-01:00) Azores" display-name-key="(UTC-01:00) Azores">Atlantic/Azores</value>
+      <value name="(UTC) Coordinated Universal Time" display-name-key="(UTC) Coordinated Universal Time">UTC</value>
+      <value name="(UTC+00:00) Dublin, Edinburgh, Lisbon, London" display-name-key="(UTC+00:00) Dublin, Edinburgh, Lisbon, London">Europe/London</value>
+      <value name="(UTC+01:00) West Central Africa" display-name-key="(UTC+01:00) West Central Africa">Africa/Lagos</value>
+      <value name="(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna" display-name-key="(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna">Europe/Berlin</value>
+      <value name="(UTC+01:00) Brussels, Copenhagen, Madrid, Paris" display-name-key="(UTC+01:00) Brussels, Copenhagen, Madrid, Paris">Europe/Brussels</value>
+      <value name="(UTC+01:00) Sarajevo, Skopje, Warsaw, Zagreb" display-name-key="(UTC+01:00) Sarajevo, Skopje, Warsaw, Zagreb">Europe/Warsaw</value>
+      <value name="(UTC+02:00) Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius" display-name-key="(UTC+02:00) Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius">Europe/Helsinki</value>
+      <value name="(UTC+02:00) Athens, Bucharest" display-name-key="(UTC+02:00) Athens, Bucharest">Europe/Bucharest</value>
+      <value name="(UTC+02:00) Jerusalem" display-name-key="(UTC+02:00) Jerusalem">Asia/Jerusalem</value>
+      <value name="(UTC+02:00) Cairo" display-name-key="(UTC+02:00) Cairo">Africa/Cairo</value>
+      <value name="(UTC+02:00) Harare, Pretoria" display-name-key="(UTC+02:00) Harare, Pretoria">Africa/Johannesburg</value>
+      <value name="(UTC+03:00) Istanbul" display-name-key="(UTC+03:00) Istanbul">Europe/Istanbul</value>
+      <value name="(UTC+03:00) Moscow, St. Petersburg" display-name-key="(UTC+03:00) Moscow, St. Petersburg">Europe/Moscow</value>
+      <value name="(UTC+03:00) Kuwait, Riyadh" display-name-key="(UTC+03:00) Kuwait, Riyadh">Asia/Riyadh</value>
+      <value name="(UTC+03:00) Nairobi" display-name-key="(UTC+03:00) Nairobi">Africa/Nairobi</value>
+      <value name="(UTC+03:30) Tehran" display-name-key="(UTC+03:30) Tehran">Asia/Tehran</value>
+      <value name="(UTC+04:00) Abu Dhabi, Muscat" display-name-key="(UTC+04:00) Abu Dhabi, Muscat">Asia/Dubai</value>
+      <value name="(UTC+05:00) Islamabad, Karachi" display-name-key="(UTC+05:00) Islamabad, Karachi">Asia/Karachi</value>
+      <value name="(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi" display-name-key="(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi">Asia/Kolkata</value>
+      <value name="(UTC+06:00) Dhaka" display-name-key="(UTC+06:00) Dhaka">Asia/Dhaka</value>
+      <value name="(UTC+07:00) Bangkok, Hanoi, Jakarta" display-name-key="(UTC+07:00) Bangkok, Hanoi, Jakarta">Asia/Bangkok</value>
+      <value name="(UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi" display-name-key="(UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi">Asia/Shanghai</value>
+      <value name="(UTC+08:00) Kuala Lumpur, Singapore" display-name-key="(UTC+08:00) Kuala Lumpur, Singapore">Asia/Singapore</value>
+      <value name="(UTC+08:00) Perth" display-name-key="(UTC+08:00) Perth">Australia/Perth</value>
+      <value name="(UTC+09:00) Osaka, Sapporo, Tokyo" display-name-key="(UTC+09:00) Osaka, Sapporo, Tokyo">Asia/Tokyo</value>
+      <value name="(UTC+09:00) Seoul" display-name-key="(UTC+09:00) Seoul">Asia/Seoul</value>
+      <value name="(UTC+09:30) Adelaide" display-name-key="(UTC+09:30) Adelaide">Australia/Adelaide</value>
+      <value name="(UTC+10:00) Canberra, Melbourne, Sydney" display-name-key="(UTC+10:00) Canberra, Melbourne, Sydney">Australia/Sydney</value>
+      <value name="(UTC+11:00) Solomon Is., New Caledonia" display-name-key="(UTC+11:00) Solomon Is., New Caledonia">Pacific/Guadalcanal</value>
+      <value name="(UTC+12:00) Auckland, Wellington" display-name-key="(UTC+12:00) Auckland, Wellington">Pacific/Auckland</value>
+      <value name="(UTC+13:00) Samoa" display-name-key="(UTC+13:00) Samoa">Pacific/Apia</value>
+      <value name="(UTC+14:00) Kiritimati Island" display-name-key="(UTC+14:00) Kiritimati Island">Pacific/Kiritimati</value>
+    </property>
+
+    <property name="TimezoneLabel2"
+      display-name-key="Timezone 2 Label"
+      description-key="Custom label for Timezone 2, e.g. HQ, Client. Leave empty to use the timezone name."
+      of-type="SingleLine.Text"
+      usage="input"
+      required="false"
+      default-value="" />
+
+    <property name="Timezone3"
+      display-name-key="Timezone 3"
+      description-key="Third additional timezone"
+      of-type="Enum"
+      usage="input"
+      required="false"
+      default-value="none">
+      <value name="None" display-name-key="None">none</value>
+      <value name="(UTC-12:00) International Date Line West" display-name-key="(UTC-12:00) International Date Line West">Etc/GMT+12</value>
+      <value name="(UTC-11:00) Coordinated Universal Time-11" display-name-key="(UTC-11:00) Coordinated Universal Time-11">Pacific/Midway</value>
+      <value name="(UTC-10:00) Hawaii" display-name-key="(UTC-10:00) Hawaii">Pacific/Honolulu</value>
+      <value name="(UTC-09:00) Alaska" display-name-key="(UTC-09:00) Alaska">America/Anchorage</value>
+      <value name="(UTC-08:00) Pacific Time (US &amp; Canada)" display-name-key="(UTC-08:00) Pacific Time (US &amp; Canada)">America/Los_Angeles</value>
+      <value name="(UTC-07:00) Mountain Time (US &amp; Canada)" display-name-key="(UTC-07:00) Mountain Time (US &amp; Canada)">America/Denver</value>
+      <value name="(UTC-07:00) Arizona" display-name-key="(UTC-07:00) Arizona">America/Phoenix</value>
+      <value name="(UTC-06:00) Central Time (US &amp; Canada)" display-name-key="(UTC-06:00) Central Time (US &amp; Canada)">America/Chicago</value>
+      <value name="(UTC-06:00) Guadalajara, Mexico City, Monterrey" display-name-key="(UTC-06:00) Guadalajara, Mexico City, Monterrey">America/Mexico_City</value>
+      <value name="(UTC-05:00) Eastern Time (US &amp; Canada)" display-name-key="(UTC-05:00) Eastern Time (US &amp; Canada)">America/New_York</value>
+      <value name="(UTC-05:00) Bogota, Lima, Quito, Rio Branco" display-name-key="(UTC-05:00) Bogota, Lima, Quito, Rio Branco">America/Bogota</value>
+      <value name="(UTC-04:00) Atlantic Time (Canada)" display-name-key="(UTC-04:00) Atlantic Time (Canada)">America/Halifax</value>
+      <value name="(UTC-04:00) Santiago" display-name-key="(UTC-04:00) Santiago">America/Santiago</value>
+      <value name="(UTC-03:30) Newfoundland" display-name-key="(UTC-03:30) Newfoundland">America/St_Johns</value>
+      <value name="(UTC-03:00) Brasilia" display-name-key="(UTC-03:00) Brasilia">America/Sao_Paulo</value>
+      <value name="(UTC-03:00) City of Buenos Aires" display-name-key="(UTC-03:00) City of Buenos Aires">America/Argentina/Buenos_Aires</value>
+      <value name="(UTC-02:00) Greenland" display-name-key="(UTC-02:00) Greenland">America/Godthab</value>
+      <value name="(UTC-01:00) Azores" display-name-key="(UTC-01:00) Azores">Atlantic/Azores</value>
+      <value name="(UTC) Coordinated Universal Time" display-name-key="(UTC) Coordinated Universal Time">UTC</value>
+      <value name="(UTC+00:00) Dublin, Edinburgh, Lisbon, London" display-name-key="(UTC+00:00) Dublin, Edinburgh, Lisbon, London">Europe/London</value>
+      <value name="(UTC+01:00) West Central Africa" display-name-key="(UTC+01:00) West Central Africa">Africa/Lagos</value>
+      <value name="(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna" display-name-key="(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna">Europe/Berlin</value>
+      <value name="(UTC+01:00) Brussels, Copenhagen, Madrid, Paris" display-name-key="(UTC+01:00) Brussels, Copenhagen, Madrid, Paris">Europe/Brussels</value>
+      <value name="(UTC+01:00) Sarajevo, Skopje, Warsaw, Zagreb" display-name-key="(UTC+01:00) Sarajevo, Skopje, Warsaw, Zagreb">Europe/Warsaw</value>
+      <value name="(UTC+02:00) Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius" display-name-key="(UTC+02:00) Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius">Europe/Helsinki</value>
+      <value name="(UTC+02:00) Athens, Bucharest" display-name-key="(UTC+02:00) Athens, Bucharest">Europe/Bucharest</value>
+      <value name="(UTC+02:00) Jerusalem" display-name-key="(UTC+02:00) Jerusalem">Asia/Jerusalem</value>
+      <value name="(UTC+02:00) Cairo" display-name-key="(UTC+02:00) Cairo">Africa/Cairo</value>
+      <value name="(UTC+02:00) Harare, Pretoria" display-name-key="(UTC+02:00) Harare, Pretoria">Africa/Johannesburg</value>
+      <value name="(UTC+03:00) Istanbul" display-name-key="(UTC+03:00) Istanbul">Europe/Istanbul</value>
+      <value name="(UTC+03:00) Moscow, St. Petersburg" display-name-key="(UTC+03:00) Moscow, St. Petersburg">Europe/Moscow</value>
+      <value name="(UTC+03:00) Kuwait, Riyadh" display-name-key="(UTC+03:00) Kuwait, Riyadh">Asia/Riyadh</value>
+      <value name="(UTC+03:00) Nairobi" display-name-key="(UTC+03:00) Nairobi">Africa/Nairobi</value>
+      <value name="(UTC+03:30) Tehran" display-name-key="(UTC+03:30) Tehran">Asia/Tehran</value>
+      <value name="(UTC+04:00) Abu Dhabi, Muscat" display-name-key="(UTC+04:00) Abu Dhabi, Muscat">Asia/Dubai</value>
+      <value name="(UTC+05:00) Islamabad, Karachi" display-name-key="(UTC+05:00) Islamabad, Karachi">Asia/Karachi</value>
+      <value name="(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi" display-name-key="(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi">Asia/Kolkata</value>
+      <value name="(UTC+06:00) Dhaka" display-name-key="(UTC+06:00) Dhaka">Asia/Dhaka</value>
+      <value name="(UTC+07:00) Bangkok, Hanoi, Jakarta" display-name-key="(UTC+07:00) Bangkok, Hanoi, Jakarta">Asia/Bangkok</value>
+      <value name="(UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi" display-name-key="(UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi">Asia/Shanghai</value>
+      <value name="(UTC+08:00) Kuala Lumpur, Singapore" display-name-key="(UTC+08:00) Kuala Lumpur, Singapore">Asia/Singapore</value>
+      <value name="(UTC+08:00) Perth" display-name-key="(UTC+08:00) Perth">Australia/Perth</value>
+      <value name="(UTC+09:00) Osaka, Sapporo, Tokyo" display-name-key="(UTC+09:00) Osaka, Sapporo, Tokyo">Asia/Tokyo</value>
+      <value name="(UTC+09:00) Seoul" display-name-key="(UTC+09:00) Seoul">Asia/Seoul</value>
+      <value name="(UTC+09:30) Adelaide" display-name-key="(UTC+09:30) Adelaide">Australia/Adelaide</value>
+      <value name="(UTC+10:00) Canberra, Melbourne, Sydney" display-name-key="(UTC+10:00) Canberra, Melbourne, Sydney">Australia/Sydney</value>
+      <value name="(UTC+11:00) Solomon Is., New Caledonia" display-name-key="(UTC+11:00) Solomon Is., New Caledonia">Pacific/Guadalcanal</value>
+      <value name="(UTC+12:00) Auckland, Wellington" display-name-key="(UTC+12:00) Auckland, Wellington">Pacific/Auckland</value>
+      <value name="(UTC+13:00) Samoa" display-name-key="(UTC+13:00) Samoa">Pacific/Apia</value>
+      <value name="(UTC+14:00) Kiritimati Island" display-name-key="(UTC+14:00) Kiritimati Island">Pacific/Kiritimati</value>
+    </property>
+
+    <property name="TimezoneLabel3"
+      display-name-key="Timezone 3 Label"
+      description-key="Custom label for Timezone 3, e.g. HQ, Client. Leave empty to use the timezone name."
+      of-type="SingleLine.Text"
+      usage="input"
+      required="false"
+      default-value="" />
+
+    <property name="MaxUserTimezones"
+      display-name-key="Max User Timezones"
+      description-key="Maximum number of additional timezones end users can add (1-50, default 5)"
+      of-type="Whole.None"
+      usage="input"
+      required="false"
+      default-value="5" />
+
+    <property name="DisplayMode"
+      display-name-key="Display Mode"
+      description-key="Table shows a compact grid; Cards shows horizontal row cards with day/night theming"
+      of-type="Enum"
+      usage="input"
+      required="false"
+      default-value="table">
+      <value name="Table" display-name-key="Table">table</value>
+      <value name="Cards" display-name-key="Cards">cards</value>
+    </property>
+
+    <property name="BusinessHoursStart"
+      display-name-key="Business Hours Start"
+      description-key="Hour daytime begins (0-23, default 9). Cards show light theme during business hours, dark gradient outside."
+      of-type="Whole.None"
+      usage="input"
+      required="false"
+      default-value="9" />
+
+    <property name="BusinessHoursEnd"
+      display-name-key="Business Hours End"
+      description-key="Hour daytime ends, exclusive (1-24, default 18). Must be greater than Business Hours Start."
+      of-type="Whole.None"
+      usage="input"
+      required="false"
+      default-value="18" />
+
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <resx path="strings/TimezoneDisplay.1033.resx" version="1.0.0" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+    </resources>
+
+  </control>
+</manifest>
