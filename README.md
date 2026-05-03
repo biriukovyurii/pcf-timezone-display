@@ -20,7 +20,21 @@ Admins pick up to three default timezones and set an optional label for each (e.
 
 ## Screenshots
 
-> Screenshots coming soon.
+**Cards mode** — end-user view on a Dynamics 365 form. Day/night theming reflects each zone's local time; the `+1d` badge marks zones where the converted time crosses a date boundary. End users can add their own zones (with the `×` to remove), and additions persist per-record.
+
+![Cards mode on a model-driven form](docs/screenshots/cards-mode-hero.jpg)
+
+**Table mode** — a denser layout for forms where vertical space matters.
+
+![Table mode on a model-driven form](docs/screenshots/table-mode.jpg)
+
+**Admin configuration** — pick the bound DateTime field and up to three default timezones with optional custom labels, all in the standard form designer properties panel.
+
+![Admin configuration in the form designer](docs/screenshots/admin-configuration.jpg)
+
+**Adding a timezone at runtime** — end users pick from a curated list of ~50 IANA zones, organized by UTC offset.
+
+![End user adding a timezone](docs/screenshots/end-user-add-timezone.jpg)
 
 ## Installation
 
